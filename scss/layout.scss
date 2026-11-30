@@ -8,9 +8,22 @@
   overflow: hidden;
   // align-items: center;
   transition: all 0.25s ease;
+  &:after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 1px;
+    background-color: #fff;
+    position: absolute;
+    transition: all 0.25s ease;
+    top: 99px;
+  }
   &.active {
     height: 300px;
     background-color: #fff;
+    &:after {
+      background-color: #ccc;
+    }
     .gnb {
       color: #000;
     }

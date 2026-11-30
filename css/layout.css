@@ -7,9 +7,22 @@
   overflow: hidden;
   transition: all 0.25s ease;
 }
+.header:after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  background-color: #fff;
+  position: absolute;
+  transition: all 0.25s ease;
+  top: 99px;
+}
 .header.active {
   height: 300px;
   background-color: #fff;
+}
+.header.active:after {
+  background-color: #ccc;
 }
 .header.active .gnb {
   color: #000;
